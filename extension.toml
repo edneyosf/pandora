@@ -3,6 +3,6 @@ name = "Pandora"
 version = "0.0.1"
 schema_version = 1
 description = "Pandora theme for Zed"
-repository = "https://github.com/edneyosf/pandora"
+repository = "https://github.com/edneyosf/pandora-zed"
 authors = ["Edney Osf <edney.osf@gmail.com>"]
 themes = ["themes/pandora.json"]
