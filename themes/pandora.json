@@ -51,7 +51,7 @@
         "search.match_background": "#74ade866",
         "panel.background": "#232338ff",
         "panel.focused_border": "#00000000",
-        "panel.overlay_background": "#00000000",
+        "panel.overlay_background": "#232338ff",
         "pane.focused_border": null,
         "scrollbar.thumb.background": "#2F2F4C",
         "scrollbar.thumb.hover_background": "#4E4E7E",
@@ -69,7 +69,7 @@
         "editor.hover_line_number": "#acb0b4",
         "editor.invisible": "#878a98ff",
         "editor.wrap_guide": "#2F2F4C",
-        "editor.active_wrap_guide": "#",
+        "editor.active_wrap_guide": "#000",
         "editor.indent_guide": "#2F2F4C",
         "editor.indent_guide_active": "#4E4E7E",
         "editor.document_highlight.read_background": "#5A62A346",
@@ -156,6 +156,11 @@
         "warning.border": "#fab387",
         "players": [
           {
+            "cursor": "#CFB5FF",
+            "background": "#CFB5FF",
+            "selection": "#2F2F4C"
+          },
+          {
             "cursor": "#7AA2F7",
             "background": "#7AA2F7",
             "selection": "#7AA2F73d"
@@ -169,11 +174,6 @@
             "cursor": "#bf956aff",
             "background": "#bf956aff",
             "selection": "#bf956a3d"
-          },
-          {
-            "cursor": "#b477cfff",
-            "background": "#b477cfff",
-            "selection": "#b477cf3d"
           },
           {
             "cursor": "#6eb4bfff",
